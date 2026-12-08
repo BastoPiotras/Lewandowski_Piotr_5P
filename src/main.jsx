@@ -6,18 +6,18 @@ import Card from './components/Card';
 import ButtonMsg from './components/ButtonMsg';
 
 const hasla = [
-  ['Solaire z Astory', 'Rycerz-wojownik słońca. Znany z okrzyku "Praise the Sun!".'],
-  ['Artorias', 'Jeden z czterech rycerzy Gwyna. Walczył z Otchłanią.'],
-  ['Ornstein i Smough', 'Dwaj strażnicy Anor Londo. Pierwszy poważny test umiejętności.'],
-  ['Gwyn', 'Pan Popiołu, który poświęcił się, żeby podtrzymać Pierwszy Płomień.'],
-  ['Firelink Shrine', 'Główne miejsce odpoczynku w Lordran. Stąd idziesz w każdą stronę.'],
-  ['Ognisko', 'Miejsce zapisu gry i odpoczynku. Po odpoczynku wrogowie wracają.'],
-  ['Flaszka Estusa', 'Podstawowy sposób leczenia. Ma ograniczoną liczbę użyć.'],
-  ['Seath Bezłuski', 'Smok bez łusek, który chciał być nieśmiertelny.'],
-  ['Siegmeyer z Catarina', 'Rycerz w cebulowej zbroi. Jeden z ulubionych NPC-ów graczy.'],
-  ['Sif', 'Wielki Szary Wilk, który pilnuje grobu Artoriasa.'],
-  ['Anor Londo', 'Złote miasto bogów, znane z pięknej architektury i łuczników.'],
-  ["Demon's Souls", 'Gra z 2009 roku, duchowy poprzednik Dark Souls.']
+  ['Unik (Roll)', 'Daje chwilową nietykalność na obrażenia, ale zużywa staminkę.'],
+  ['Stamina', 'Zielony pasek. Potrzebny do bicia, uników i trzymania tarczy.'],
+  ['Parowanie (Parry)', 'Zbija cios w odpowiednim momencie i pozwala zrobić mocny kontratak.'],
+  ['Backstab', 'Mocny cios w plecy przeciwnika, jak uda się zajść od tyłu.'],
+  ['Ognisko', 'Odnowienie życia i estusów, ale zwykli wrogowie wstają od nowa.'],
+  ['Dusze', 'Waluta do ulepszania postaci i broni. Tracisz je po śmierci i możesz podnieść.'],
+  ['Człowieczeństwo', 'Pozwala rozpalać ogniska na więcej estusów i przyzywać pomoc.'],
+  ['Udźwig (Equip Load)', 'Jak masz za ciężki ekwipunek, to wolniej chodzisz i ciężko robisz uniki.'],
+  ['Klatki nietykalności', 'Krótki moment podczas uniku, kiedy cios nie zadaje obrażeń.'],
+  ['Ulepszanie broni', 'Zwiększa obrażenia u kowala za pomocą dusz i odłamków tytanitu.'],
+  ['Poise', 'Odporność na przerwanie ataku, żeby przeciwnik nie wybijał cię z ciosu.'],
+  ['Inwazje', 'Inny gracz może wbić do świata i spróbować cię zabić.']
 ];
 
 const ciekawostki = [
