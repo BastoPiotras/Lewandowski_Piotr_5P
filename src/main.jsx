@@ -4,7 +4,7 @@ import './styles.css';
 import Header from './components/Header';
 import Card from './components/Card';
 import ButtonMsg from './components/ButtonMsg';
-import SearchBox from './components/SearchBox';
+//import SearchBox from './components/SearchBox';
 
 
 const hasla = [
